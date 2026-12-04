@@ -74,10 +74,13 @@ BeautifulYTTypeLocalPlayer/
 ├── styles.css
 ├── popup.html
 ├── popup.js
-└── icons/
-    ├── icon16.png
-    ├── icon48.png
-    └── icon128.png
+├── icons/
+│   ├── icon16.png
+│   ├── icon48.png
+│   └── icon128.png
+└── docs/
+    ├── screen.png       # Скриншот плеера
+    └── c.menu.png       # Скриншот контекстного меню
 ```
 
 ## ⌨️ Горячие клавиши
