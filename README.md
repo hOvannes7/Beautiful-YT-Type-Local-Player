@@ -66,10 +66,10 @@
 BeautifulYTTypeLocalPlayer/
 ├── manifest.json
 ├── README.md
-├── content.js           # Плеер (file://)
-├── frame.html           # Служебная страница: достаёт кадр для «Копировать кадр»
+├── content.js              # Плеер (file://)
+├── frame.html              # Служебная страница: достаёт кадр для «Копировать кадр»
 ├── frame.js
-├── boost.html           # Служебная страница: усиление звука выше 100%
+├── boost.html              # Служебная страница: усиление звука выше 100%
 ├── boost.js
 ├── styles.css
 ├── popup.html
@@ -79,8 +79,8 @@ BeautifulYTTypeLocalPlayer/
 │   ├── icon48.png
 │   └── icon128.png
 └── docs/
-    ├── screen.png       # Скриншот плеера
-    └── context-menu.png       # Скриншот контекстного меню
+    ├── screen.png          # Скриншот плеера
+    └── context-menu.png    # Скриншот контекстного меню
 ```
 
 ## ⌨️ Горячие клавиши
