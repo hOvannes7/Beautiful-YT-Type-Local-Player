@@ -15,6 +15,14 @@
   <em>Современный интерфейс вместо стандартного плеера Chrome для файлов <code>file://</code></em>
 </p>
 
+<p align="center">
+  <img src="docs/screen.png" alt="Плеер" width="800">
+</p>
+
+<p align="center">
+  <img src="docs/context-menu.png" alt="Контекстное меню" width="500">
+</p>
+
 ---
 
 ## 📖 О проекте
