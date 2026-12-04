@@ -80,7 +80,7 @@ BeautifulYTTypeLocalPlayer/
 │   └── icon128.png
 └── docs/
     ├── screen.png       # Скриншот плеера
-    └── c.menu.png       # Скриншот контекстного меню
+    └── context-menu.png       # Скриншот контекстного меню
 ```
 
 ## ⌨️ Горячие клавиши
